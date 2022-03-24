@@ -6,7 +6,9 @@ As plugin manager [packer](https://github.com/wbthomason/packer.nvim#quickstart)
 
 ### Search engine
 
-For adding complete support for the search engine [ripgrep](https://github.com/BurntSushi/ripgrep#installation) & [fd](https://github.com/sharkdp/fd#installation)
+For adding complete support for the search engine:
+- [ripgrep](https://github.com/BurntSushi/ripgrep#installation)
+- [fd](https://github.com/sharkdp/fd#installation)
 
 ### Markdown support
 
