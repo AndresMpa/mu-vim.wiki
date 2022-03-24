@@ -1,6 +1,4 @@
-# General dependencies
-
-### [Lua Core](https://github.com/AndresMpa/mu-vim#lua-core-version)
+# [Lua Core](https://github.com/AndresMpa/mu-vim#lua-core-version)
 
 As plugin manager [packer](https://github.com/wbthomason/packer.nvim#quickstart), you will also need [Lua language](https://www.lua.org/download.html)
 
@@ -26,7 +24,7 @@ dependecy, you need:
 
 ***
 
-### [VimScript LTS](https://github.com/AndresMpa/mu-vim#vimscript-lts-version) & [Sigle init.vim (Mini config)](https://github.com/AndresMpa/mu-vim#sigle-initvim-mini-config)
+# [VimScript LTS](https://github.com/AndresMpa/mu-vim#vimscript-lts-version) & [Sigle init.vim (Mini config)](https://github.com/AndresMpa/mu-vim#sigle-initvim-mini-config)
 
 Both implementations use [plug](https://github.com/junegunn/vim-plug#installation) as plugin manager
 
