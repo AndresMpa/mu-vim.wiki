@@ -4,6 +4,10 @@ As plugin manager [packer](https://github.com/wbthomason/packer.nvim#quickstart)
 
 ## Optional dependencies
 
+### Search engine
+
+For adding complete support for the search engine [ripgrep](https://github.com/BurntSushi/ripgrep#installation) & [fd](https://github.com/sharkdp/fd#installation)
+
 ### Markdown support
 
 Follow these steps on your init.vim or .vimrc
