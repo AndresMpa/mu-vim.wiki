@@ -1,5 +1,7 @@
 # [Lua Core](https://github.com/AndresMpa/mu-vim#lua-core-version)
 
+## Packer
+
 As plugin manager [packer](https://github.com/wbthomason/packer.nvim#quickstart), you will also need [Lua language](https://www.lua.org/download.html), also for Windows users packer is available through [choco](https://learn.hashicorp.com/tutorials/packer/get-started-install-cli)
 
 #### Linux
@@ -112,6 +114,8 @@ No supported
 ***
 
 # [VimScript LTS](https://github.com/AndresMpa/mu-vim#vimscript-lts-version) & [Sigle init.vim (Mini config)](https://github.com/AndresMpa/mu-vim#sigle-initvim-mini-config)
+
+## Plug
 
 Both implementations use [plug](https://github.com/junegunn/vim-plug#installation) as plugin manager
 
