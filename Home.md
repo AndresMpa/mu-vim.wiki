@@ -16,6 +16,12 @@ on this wiki, dedicated to help to understand Lua as a language on its easier ve
 Μμ Vim uses (this also can help people to use NeoVim with Lua), check the content table to see
 this information. If you read Μμ Vim main README there you can see other two versions of Μμ Vim, 
 [VimScript](https://github.com/AndresMpa/mu-vim/tree/singleFile) what is pretty similar to Μμ Vim Lua, 
-[singleFile](https://github.com/AndresMpa/mu-vim/tree/singleFile)
+[single file](https://github.com/AndresMpa/mu-vim/tree/singleFile)
 
-## Content
+# Content
+
+### Installation and troubling
+
+[Installation guide for Lua](https://github.com/AndresMpa/mu-vim/wiki/General-dependencies#lua-core)
+
+[Installation guide for VimScript and Single file](https://github.com/AndresMpa/mu-vim/wiki/General-dependencies#vimscript-lts--sigle-initvim-mini-config)
