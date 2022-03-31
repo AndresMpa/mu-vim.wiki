@@ -4,21 +4,12 @@
 
 As plugin manager [packer](https://github.com/wbthomason/packer.nvim#quickstart), you will also need [Lua language](https://www.lua.org/download.html), also for Windows users packer is available through [choco](https://learn.hashicorp.com/tutorials/packer/get-started-install-cli)
 
-#### Linux
+#### Linux & macOS
 
 ##### Ubuntu (apt)
 ```
-sudo apt-get update && sudo apt-get install packer
-```
-
-##### CentOS (yum)
-```
-sudo yum -y install packer
-```
-
-##### Fedora (dnf)
-```
-sudo dnf -y install packer
+git clone --depth 1 https://github.com/wbthomason/packer.nvim\
+ ~/.local/share/nvim/site/pack/packer/start/packer.nvim
 ```
 
 ##### Arch Linux (AUR)
@@ -26,16 +17,9 @@ sudo dnf -y install packer
 yay packer
 ```
 
-#### macOS
-```
-brew tap hashicorp/tap
-brew install hashicorp/tap/packer
-brew upgrade hashicorp/tap/packer
-```
-
 #### Windows
 ```
-choco install packer
+git clone https://github.com/wbthomason/packer.nvim "$env:LOCALAPPDATA\nvim-data\site\pack\packer\start\packer.nvim"
 ```
 
 ## Optional dependencies
