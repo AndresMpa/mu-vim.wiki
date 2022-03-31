@@ -115,6 +115,30 @@ No supported
 
 Both implementations use [plug](https://github.com/junegunn/vim-plug#installation) as plugin manager
 
+#### Linux & macOS (Vim)
+```
+curl -fLo ~/.vim/autoload/plug.vim --create-dirs \
+    https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
+```
+
+#### Windows (Vim)
+```
+iwr -useb https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim |`
+    ni $HOME/vimfiles/autoload/plug.vim -Force
+```
+
+#### Linux & macOS (Neo vim)
+```
+sh -c 'curl -fLo "${XDG_DATA_HOME:-$HOME/.local/share}"/nvim/site/autoload/plug.vim --create-dirs \
+       https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim'
+```
+
+#### Windows (Neo vim)
+```
+iwr -useb https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim |`
+    ni "$(@($env:XDG_DATA_HOME, $env:LOCALAPPDATA)[$null -eq $env:XDG_DATA_HOME])/nvim-data/site/autoload/plug.vim" -Force
+```
+
 ## Optional dependencies
 
 ### Search engine
@@ -125,12 +149,58 @@ To check line by line what you are looking on a file, this configuration use a
 - [the_silver_search](https://github.com/ggreer/the_silver_searcher)
 - [Ack](https://beyondgrep.com/install/)
 
+#### Linux
+
+##### Ubuntu (apt)
+```
+sudo apt-get install silversearcher-ag
+```
+
+##### CentOS (yum)
+```
+sudo yum -y install the_silver_searcher
+```
+
+##### Fedora (dnf)
+```
+sudo dnf -y install the_silver_searcher
+```
+
+##### Arch Linux (AUR)
+```
+sudo pacman -S the_silver_searcher
+```
+
+#### macOS
+```
+brew install ack
+brew install the_silver_searcher
+```
+
+#### Windows
+```
+choco install ag
+choco install ack
+```
+
 ### Live server like plugin
 
 This is pretty useful for those who make web apps; follow step 1; if it doesn't
-work, by default
+work, by default follow the [Installation](https://github.com/turbio/bracey.vim#installation)
 
-- [Installation](https://github.com/turbio/bracey.vim#installation)
+#### Using Vim
+
+```
+cd ~/.vim/plugged/bracey.vim
+npm install --prefix server
+```
+
+#### Using Neo vim
+
+```
+cd ~/.nvim/plugged/bracey.vim
+npm install --prefix server
+```
 
 ### Markdown support
 
@@ -151,6 +221,21 @@ dependecy, you need:
 - [shfmt](https://diarioinforme.com/como-usar-shfmt-para-formatear-mejor-los-scripts-de-shell/)
 
 ### R support
+
+#### Linux
+```
+sudo snap install shfmt
+```
+
+##### Arch Linux (AUR)
+```
+yay shfmt
+```
+
+#### macOS & Windows
+```
+No supported
+```
 
 This project has R support, for those cases when R is needed has been added an R plugin
 
