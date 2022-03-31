@@ -2,36 +2,36 @@
 
 As plugin manager [packer](https://github.com/wbthomason/packer.nvim#quickstart), you will also need [Lua language](https://www.lua.org/download.html), also for Windows users packer is available through [choco](https://learn.hashicorp.com/tutorials/packer/get-started-install-cli)
 
-### Linux
+#### Linux
 
-#### Ubuntu (apt)
+##### Ubuntu (apt)
 ```
 sudo apt-get update && sudo apt-get install packer
 ```
 
-#### CentOS (yum)
+##### CentOS (yum)
 ```
 sudo yum -y install packer
 ```
 
-#### Fedora (dnf)
+##### Fedora (dnf)
 ```
 sudo dnf -y install packer
 ```
 
-#### Arch Linux (AUR)
+##### Arch Linux (AUR)
 ```
 yay packer
 ```
 
-### macOS
+#### macOS
 ```
 brew tap hashicorp/tap
 brew install hashicorp/tap/packer
 brew upgrade hashicorp/tap/packer
 ```
 
-### Windows
+#### Windows
 ```
 choco install packer
 ```
@@ -44,34 +44,34 @@ For adding complete support for the search engine:
 - [ripgrep](https://github.com/BurntSushi/ripgrep#installation)
 - [fd](https://github.com/sharkdp/fd#installation)
 
-### Linux
+#### Linux
 
-#### Ubuntu (apt)
+##### Ubuntu (apt)
 ```
 sudo apt-get update && sudo apt-get install ripgrep fd-find
 ```
 
-#### CentOS (yum)
+##### CentOS (yum)
 ```
 sudo yum -y install ripgrep fd
 ```
 
-#### Fedora (dnf)
+##### Fedora (dnf)
 ```
 sudo dnf install ripgrep fd
 ```
 
-#### Arch Linux (AUR)
+##### Arch Linux (AUR)
 ```
 sudo pacman -S ripgrep fd
 ```
 
-### macOS
+#### macOS
 ```
 brew install ripgrep fd
 ```
 
-### Windows
+#### Windows
 ```
 choco install ripgrep fd
 ```
@@ -94,17 +94,17 @@ dependecy, you need:
 
 - [shfmt](https://diarioinforme.com/como-usar-shfmt-para-formatear-mejor-los-scripts-de-shell/)
 
-### Linux
+#### Linux
 ```
 sudo snap install shfmt
 ```
 
-#### Arch Linux (AUR)
+##### Arch Linux (AUR)
 ```
 yay shfmt
 ```
 
-### macOS & Windows
+#### macOS & Windows
 ```
 No supported
 ```
