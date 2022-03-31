@@ -5,8 +5,6 @@
 As plugin manager [packer](https://github.com/wbthomason/packer.nvim#quickstart), you will also need [Lua language](https://www.lua.org/download.html), also for Windows users packer is available through [choco](https://learn.hashicorp.com/tutorials/packer/get-started-install-cli)
 
 #### Linux & macOS
-
-##### Ubuntu (apt)
 ```
 git clone --depth 1 https://github.com/wbthomason/packer.nvim\
  ~/.local/share/nvim/site/pack/packer/start/packer.nvim
