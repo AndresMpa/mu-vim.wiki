@@ -1,4 +1,4 @@
-# Linux & Max
+# Linux & Mac (Unix)
 
 # Windows
 
