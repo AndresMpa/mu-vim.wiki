@@ -20,8 +20,18 @@ this information. If you read Μμ Vim main README there you can see other two v
 
 # Content
 
+### Terminal customization and tooling
+
+[Linux & Mac (Unix)](https://github.com/AndresMpa/mu-vim/wiki/Customization#linux--max)
+
+[Windows terminal](https://github.com/AndresMpa/mu-vim/wiki/Customization#windows)
+
 ### Installation and troubling
 
 [Installation guide for Lua](https://github.com/AndresMpa/mu-vim/wiki/General-dependencies#lua-core)
 
 [Installation guide for VimScript and Single file](https://github.com/AndresMpa/mu-vim/wiki/General-dependencies#vimscript-lts--sigle-initvim-mini-config)
+
+### Tutorials
+
+[Lua language]( https://github.com/AndresMpa/mu-vim/wiki/Tutorials#lua-core)
