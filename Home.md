@@ -22,7 +22,7 @@ this information. If you read Μμ Vim main README there you can see other two v
 
 ### Terminal customization and tooling
 
-[Linux & Mac (Unix)](https://github.com/AndresMpa/mu-vim/wiki/Customization#linux--max)
+[Linux & Mac (Unix)](https://github.com/AndresMpa/mu-vim/wiki/Customization#linux--mac-unix)
 
 [Windows terminal](https://github.com/AndresMpa/mu-vim/wiki/Customization#windows)
 
