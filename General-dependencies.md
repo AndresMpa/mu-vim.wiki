@@ -76,16 +76,18 @@ It may be a good idea to have Lua support since this configuration have been wri
 if you want Lua support, you will need:
 
 
-- [LuaFormatter](https://github.com/Koihik/LuaFormatter)
+- [StyLua](https://github.com/JohnnyMorganz/StyLua)
 
-##### LuaRocks (Recommended option)
+##### Mason (Recommended option)
 ```
-luarocks install --server=https://luarocks.org/dev luaformatter
+:Mason
+# Search "stylua" on formatters
+# Install it
 ```
 
 ##### Arch Linux (AUR)
 ```
-yay lua-format
+yay stylua
 ```
 
 ### Bash support
