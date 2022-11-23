@@ -70,6 +70,24 @@ Follow these steps on your init.lua
 :call mkdp#util#install()
 ```
 
+### Lua support
+
+It may be a good idea to have Lua support since this configuration have been written in that language,
+if you want Lua support, you will need:
+
+
+- [LuaFormatter](https://github.com/Koihik/LuaFormatter)
+
+##### LuaRocks (Recommended option)
+```
+luarocks install --server=https://luarocks.org/dev luaformatter
+```
+
+##### Arch Linux (AUR)
+```
+yay lua-format
+```
+
 ### Bash support
 
 For OS maintenance, Bash scripting is a good tool that's why this configuration
