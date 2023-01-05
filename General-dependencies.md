@@ -208,6 +208,13 @@ cd ~/.nvim/plugged/bracey.vim
 npm install --prefix server
 ```
 
+If this directory doesn't exist, try:
+
+```
+~/.local/share/nvim/site/pack/packer/opt/bracey.vim
+npm install --prefix server
+```
+
 ### Markdown support
 
 Follow these steps on your init.vim or .vimrc
