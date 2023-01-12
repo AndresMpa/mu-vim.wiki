@@ -69,6 +69,19 @@ Follow these steps on your init.lua
 <Space> + p + i
 :call mkdp#util#install()
 ```
+### Image preview support
+
+This is a required dependency, it may be also found in some other supported OS on [the maintainer repo](https://github.com/TheZoraiz/ascii-image-converter#aur)
+
+##### Ubuntu (apt)
+```
+sudo apt install -y ascii-image-converter
+```
+
+##### Arch Linux
+```
+yay -S ascii-image-converter-git
+```
 
 ### Lua support
 
